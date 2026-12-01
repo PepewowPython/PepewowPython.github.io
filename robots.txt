@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pepewowpython.github.io/muda/sitemap.xml
+Sitemap: https://pepewowpython.github.io/sitemap.xml

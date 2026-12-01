@@ -4,7 +4,7 @@ El sitio ya tiene todo lo que AdSense revisa: contenido propio, páginas de [pri
 
 ## 1. Dominio propio
 
-AdSense no aprueba sitios en subdominios gratuitos como `*.github.io`, así que necesitas un dominio (unos 10 USD al año en Namecheap, Porkbun, Cloudflare, etc.).
+La política de AdSense admite subdominios de plataformas de la Public Suffix List (como `github.io`), así que primero se prueba con `pepewowpython.github.io`. Si AdSense lo rechaza, compra un dominio .com (el consejo recomendó Cloudflare Registrar, ~11 USD al año).
 
 1. En GitHub: **Settings › Pages › Custom domain**, escribe tu dominio y guarda.
 2. En tu proveedor DNS:
@@ -16,13 +16,12 @@ Guía oficial: [Administrar un dominio personalizado](https://docs.github.com/es
 
 ## 2. Cambiar las URLs del sitio
 
-Reemplaza `https://pepewowpython.github.io/muda/` por tu dominio en:
+Reemplaza `https://pepewowpython.github.io/` por tu dominio en:
 
 - `index.html`: `canonical`, `og:url`, `og:image` y el JSON-LD
 - `paginas/*.html`: `canonical`
 - `sitemap.xml` y `robots.txt`
 
-Con dominio propio el sitio queda en la raíz, así que en `404.html` cambia también las rutas `/muda/...` por `/...`.
 
 ## 3. Activar AdSense
 

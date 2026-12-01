@@ -13,7 +13,7 @@ Abrir `index.html` directamente con doble clic también funciona, pero el manife
 
 ## Despliegue
 
-GitHub Pages publica la rama `main` desde la raíz (`/`). Cada `git push` a `main` actualiza el sitio en uno o dos minutos. `.nojekyll` evita que GitHub procese el sitio con Jekyll.
+El repo se llama `PepewowPython.github.io`, así que GitHub Pages lo publica como sitio de usuario en la raíz de https://pepewowpython.github.io/, desde la rama `main`. Cada `git push` a `main` actualiza el sitio en uno o dos minutos. `.nojekyll` evita que GitHub procese el sitio con Jekyll.
 
 Por eso `index.html`, `404.html`, `robots.txt`, `sitemap.xml`, `ads.txt` y `manifest.webmanifest` deben quedarse en la raíz: GitHub Pages, los buscadores y AdSense los buscan ahí.
 

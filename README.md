@@ -2,7 +2,7 @@
 
 Convierte imágenes a **WebP, AVIF, JPG, PNG, ICO, BMP y PDF** sin subirlas a ningún servidor. Todo corre en el navegador, con HTML, CSS y JavaScript puros, sin dependencias.
 
-**En vivo:** https://pepewowpython.github.io/muda/
+**En vivo:** https://pepewowpython.github.io/
 
 ## Funciones
 
@@ -16,7 +16,7 @@ Convierte imágenes a **WebP, AVIF, JPG, PNG, ICO, BMP y PDF** sin subirlas a ni
 ## Estructura
 
 ```
-muda/
+PepewowPython.github.io/
 ├── index.html              Página principal (el convertidor)
 ├── 404.html                Página de error de GitHub Pages
 ├── manifest.webmanifest    Datos para instalar como app
