@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pepewowpython.github.io/muda/sitemap.xml

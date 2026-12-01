@@ -1,0 +1,2 @@
+# Reemplaza pub-XXXXXXXXXXXXXXXX con tu ID de editor de AdSense y quita el # de la línea siguiente.
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

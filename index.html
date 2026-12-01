@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muda · Convertidor de imágenes gratis: PNG, JPG, WebP, AVIF, ICO y PDF</title>
+  <meta name="description" content="Convierte imágenes a PNG, JPG, WebP, AVIF, BMP, ICO o PDF gratis y sin subirlas a ningún servidor. Por lotes, con control de calidad y tamaño, directamente en tu navegador.">
+  <meta name="theme-color" content="#EEF3F8">
+  <link rel="canonical" href="https://pepewowpython.github.io/muda/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Muda · Cambia el formato de tus imágenes sin subirlas">
+  <meta property="og:description" content="PNG, JPG, WebP, AVIF, BMP, ICO y PDF. Gratis, por lotes y 100 % en tu navegador.">
+  <meta property="og:url" content="https://pepewowpython.github.io/muda/">
+  <meta property="og:image" content="https://pepewowpython.github.io/muda/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Google AdSense: cuando te aprueben, reemplaza ca-pub-XXXXXXXXXXXXXXXX y descomenta.
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Muda",
+    "url": "https://pepewowpython.github.io/muda/",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Cualquiera (navegador)",
+    "inLanguage": "es",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "description": "Convertidor de imágenes gratuito que funciona en el navegador: PNG, JPG, WebP, AVIF, BMP, ICO y PDF."
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#mesa">Ir al convertidor</a>
+
+  <header class="top">
+    <a class="brand" href="./" aria-label="Muda, inicio">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="16" cy="20" r="10" fill="var(--cian)" style="mix-blend-mode:multiply"/>
+        <circle cx="24" cy="15" r="10" fill="var(--magenta)" style="mix-blend-mode:multiply"/>
+        <circle cx="24" cy="25" r="10" fill="var(--amarillo)" style="mix-blend-mode:multiply"/>
+      </svg>
+      <span>muda</span>
+    </a>
+    <nav class="top-nav" aria-label="Secciones">
+      <a href="#formatos">Formatos</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="acerca.html">Acerca</a>
+    </nav>
+  </header>
+
+  <div class="ad-slot ad-slot--wide" data-ad="top" aria-label="Publicidad">
+    <!-- AdSense: bloque horizontal superior
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="horizontal" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    -->
+  </div>
+
+  <main>
+    <section class="hero" id="mesa">
+      <div class="hero-copy">
+        <h1>Cambia el formato de tus imágenes sin subirlas a ningún lado.</h1>
+        <p class="lede">Arrastra fotos, capturas o logos. Muda las convierte aquí mismo, en tu navegador: nada sale de tu equipo y no hay límite de archivos.</p>
+        <ul class="facts">
+          <li><strong>Privado</strong> tus archivos nunca se suben</li>
+          <li><strong>Por lotes</strong> cientos a la vez, descarga en .zip</li>
+          <li><strong>Gratis</strong> sin registro ni marcas de agua</li>
+        </ul>
+      </div>
+
+      <div class="bench">
+        <label class="drop" id="drop" for="file">
+          <span class="crop crop--tl" aria-hidden="true"></span>
+          <span class="crop crop--tr" aria-hidden="true"></span>
+          <span class="crop crop--bl" aria-hidden="true"></span>
+          <span class="crop crop--br" aria-hidden="true"></span>
+          <svg class="reg" viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="24" cy="24" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="24" cy="24" r="6" fill="currentColor"/>
+            <path d="M24 2v44M2 24h44" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <span class="drop-title">Suelta tus imágenes aquí</span>
+          <span class="drop-sub">o <u>elige archivos</u>. También puedes pegar con Ctrl + V.</span>
+          <span class="drop-accepts">PNG, JPG, WebP, AVIF, GIF, BMP, ICO, SVG</span>
+          <input id="file" type="file" accept="image/*,.svg,.ico,.bmp,.avif,.heic" multiple>
+        </label>
+
+        <form class="controls" id="controls" onsubmit="return false">
+          <fieldset class="formats">
+            <legend>Convertir a</legend>
+            <div class="format-grid" id="formatGrid"></div>
+          </fieldset>
+
+          <div class="control-row">
+            <label class="field" id="qualityField">
+              <span class="field-label">Calidad <output id="qualityOut">85</output></span>
+              <input type="range" id="quality" min="10" max="100" step="1" value="85">
+            </label>
+            <label class="field">
+              <span class="field-label">Ancho máximo</span>
+              <span class="input-unit"><input type="number" id="maxWidth" min="0" step="1" placeholder="Original" inputmode="numeric"><span>px</span></span>
+            </label>
+            <label class="field" id="bgField">
+              <span class="field-label">Fondo para transparencias</span>
+              <span class="color-pick"><input type="color" id="bg" value="#ffffff"><span id="bgHex">#FFFFFF</span></span>
+            </label>
+          </div>
+          <p class="hint" id="formatHint"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="tray" id="tray" hidden aria-live="polite">
+      <div class="tray-head">
+        <h2 id="trayTitle">Tus imágenes</h2>
+        <div class="tray-actions">
+          <button type="button" class="btn btn--ghost" id="clearAll">Quitar todas</button>
+          <button type="button" class="btn btn--ghost" id="mergePdf" hidden>Unir en un PDF</button>
+          <button type="button" class="btn" id="downloadAll">Descargar todas (.zip)</button>
+        </div>
+      </div>
+      <p class="tray-summary" id="summary"></p>
+      <ol class="sheet" id="sheet"></ol>
+    </section>
+
+    <div class="ad-slot ad-slot--wide" data-ad="mid" aria-label="Publicidad">
+      <!-- AdSense: bloque entre el convertidor y el contenido
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+
+    <section class="steps" aria-labelledby="pasos">
+      <h2 id="pasos">Cómo funciona</h2>
+      <ol>
+        <li><h3>Añade imágenes</h3><p>Arrástralas, elígelas o pégalas desde el portapapeles. Puedes mezclar formatos.</p></li>
+        <li><h3>Elige el formato</h3><p>Ajusta calidad, ancho máximo y color de fondo. El resultado se actualiza al instante.</p></li>
+        <li><h3>Descarga</h3><p>Una por una, todas juntas en un .zip o, si eliges PDF, unidas en un solo documento.</p></li>
+      </ol>
+    </section>
+
+    <section class="formats-info" id="formatos" aria-labelledby="formatos-t">
+      <h2 id="formatos-t">¿Qué formato elegir?</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Formato</th><th scope="col">Úsalo para</th><th scope="col">Transparencia</th><th scope="col">Peso típico</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">WebP</th><td>Imágenes para web: fotos y gráficos</td><td>Sí</td><td>Muy bajo</td></tr>
+            <tr><th scope="row">AVIF</th><td>Fotos para web con la máxima compresión</td><td>Sí</td><td>El más bajo</td></tr>
+            <tr><th scope="row">JPG</th><td>Fotos que deben abrirse en cualquier lugar</td><td>No</td><td>Bajo</td></tr>
+            <tr><th scope="row">PNG</th><td>Capturas, logos y texto nítido</td><td>Sí</td><td>Alto</td></tr>
+            <tr><th scope="row">ICO</th><td>Favicons e íconos de Windows (16 a 256 px)</td><td>Sí</td><td>Bajo</td></tr>
+            <tr><th scope="row">BMP</th><td>Programas antiguos que no leen otros formatos</td><td>No</td><td>Muy alto</td></tr>
+            <tr><th scope="row">PDF</th><td>Enviar o imprimir varias imágenes como documento</td><td>No</td><td>Medio</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="faq" id="preguntas" aria-labelledby="faq-t">
+      <h2 id="faq-t">Preguntas frecuentes</h2>
+      <details><summary>¿Mis imágenes se suben a algún servidor?</summary><p>No. Toda la conversión ocurre dentro de tu navegador con JavaScript. Puedes desconectarte de internet después de abrir la página y seguirá funcionando.</p></details>
+      <details><summary>¿Hay un límite de tamaño o de archivos?</summary><p>No ponemos límites. El único límite es la memoria de tu dispositivo; en teléfonos, imágenes de más de 50 megapíxeles pueden tardar o fallar.</p></details>
+      <details><summary>¿Por qué no aparece AVIF?</summary><p>Crear AVIF depende del navegador. Chrome, Edge y Firefox recientes lo permiten; si el tuyo no, el botón aparece desactivado.</p></details>
+      <details><summary>¿Puedo abrir fotos HEIC del iPhone?</summary><p>Sí en Safari, que sabe leer HEIC. En otros navegadores, cambia en tu iPhone Ajustes › Cámara › Formatos a «Más compatible» o comparte la foto como JPG.</p></details>
+      <details><summary>¿Se conserva la información EXIF?</summary><p>No. Al convertir se eliminan los metadatos (ubicación, modelo de cámara, fecha), lo que también protege tu privacidad.</p></details>
+      <details><summary>¿Qué pasa con los GIF animados?</summary><p>Se convierte el primer fotograma. Para animaciones, conserva el GIF original o usa un editor de video.</p></details>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="ad-slot ad-slot--wide" data-ad="bottom" aria-label="Publicidad">
+      <!-- AdSense: bloque inferior
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </div>
+    <p>Muda convierte imágenes en tu navegador. Hecho en Colombia.</p>
+    <nav aria-label="Legal"><a href="privacidad.html">Privacidad</a><a href="terminos.html">Términos</a><a href="acerca.html">Acerca y contacto</a></nav>
+  </footer>
+
+  <dialog class="compare" id="compare" aria-labelledby="compareTitle">
+    <div class="compare-head">
+      <h2 id="compareTitle">Comparar</h2>
+      <button type="button" class="btn btn--ghost" id="compareClose">Cerrar</button>
+    </div>
+    <div class="compare-stage" id="compareStage">
+      <img id="cmpA" alt="Original">
+      <div class="compare-after" id="cmpAfterWrap"><img id="cmpB" alt="Convertida"></div>
+      <div class="compare-handle" id="cmpHandle" aria-hidden="true"></div>
+      <span class="compare-tag compare-tag--a" id="cmpTagA">Original</span>
+      <span class="compare-tag compare-tag--b" id="cmpTagB">Convertida</span>
+    </div>
+    <label class="compare-range"><span class="sr">Mover divisor</span><input type="range" id="cmpRange" min="0" max="100" value="50"></label>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
