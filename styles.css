@@ -251,11 +251,11 @@ tbody tr:last-child > * { border-bottom: 0; }
 
 /* ---------- Aviso ---------- */
 .toast {
-  position: fixed; left: 50%; bottom: 1.5rem; transform: translate(-50%, 150%);
+  position: fixed; left: 50%; bottom: 1.5rem; transform: translate(-50%, calc(100% + 2rem));
   background: var(--tinta); color: var(--papel); padding: .8rem 1.2rem; border-radius: 999px; font-weight: 500;
-  transition: transform .25s ease; z-index: 20; max-width: calc(100vw - 2rem);
+  visibility: hidden; transition: transform .25s ease, visibility 0s linear .25s; z-index: 20; max-width: calc(100vw - 2rem);
 }
-.toast.is-on { transform: translate(-50%, 0); }
+.toast.is-on { transform: translate(-50%, 0); visibility: visible; transition: transform .25s ease, visibility 0s; }
 
 /* ---------- Páginas legales ---------- */
 .doc { max-width: 72ch; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
