@@ -395,6 +395,9 @@
     const support = {};
     for (const f of FORMATS) support[f.id] = ['webp', 'avif'].includes(f.id) ? await canEncode(f.mime) : true;
     if (!support.webp) state.target = 'jpeg';
+    // Las páginas de conversión fijan el formato de salida con <body data-target="...">.
+    const preset = document.body.dataset.target;
+    if (preset && support[preset]) state.target = preset;
     grid.innerHTML = FORMATS.map((f) => `
       <label class="fmt" style="--fmt-ink:${f.ink}" title="${support[f.id] ? HINTS[f.id] : `Tu navegador no puede crear ${f.label}`}">
         <input type="radio" name="fmt" value="${f.id}" ${f.id === state.target ? 'checked' : ''} ${support[f.id] ? '' : 'disabled'}>

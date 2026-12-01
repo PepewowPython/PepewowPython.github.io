@@ -27,6 +27,10 @@ PepewowPython.github.io/
 │   ├── css/styles.css      Estilos y variables de diseño
 │   ├── js/app.js           Lógica de conversión e interfaz
 │   └── img/                Favicon, ícono de app e imagen para redes
+├── convertir/             Una página por conversión (png-a-jpg, png-a-ico, jpg-a-pdf, …)
+├── muda/index.html         Redirección de la dirección antigua /muda/
+├── scripts/
+│   └── generar-conversiones.py   Genera convertir/ desde index.html
 ├── paginas/
 │   ├── privacidad.html     Política de privacidad
 │   ├── terminos.html       Términos de uso

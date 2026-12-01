@@ -228,6 +228,16 @@ tbody tr:last-child > * { border-bottom: 0; }
 .faq details[open] summary::after { transform: rotate(45deg); }
 .faq details p { padding: 0 0 1.25rem; color: var(--tinta-2); }
 
+.guide h2 { margin-bottom: 1rem; }
+.guide p { max-width: 65ch; color: var(--tinta-2); font-size: var(--step-1); line-height: 1.55; }
+.guide p + p { margin-top: 1rem; }
+.related ul { list-style: none; padding: 0; margin: 1.5rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.related a {
+  display: inline-block; padding: .6rem 1rem; border: 1.5px solid var(--linea); border-radius: 999px;
+  background: var(--papel); text-decoration: none; font-weight: 600; font-size: var(--step--1);
+}
+.related a:hover { border-color: var(--tinta); color: var(--tinta); }
+
 .foot { border-top: 1px solid var(--linea); padding: 2rem 0 3rem; }
 .foot > p, .foot > nav { max-width: var(--wrap); margin: 0 auto; padding: 0 1.5rem; color: var(--tinta-2); font-size: var(--step--1); }
 .foot > p { margin-top: 1.5rem; }

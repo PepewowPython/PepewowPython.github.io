@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://pepewowpython.github.io/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://pepewowpython.github.io/convertir/png-a-jpg/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pepewowpython.github.io/convertir/jpg-a-png/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pepewowpython.github.io/convertir/png-a-webp/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pepewowpython.github.io/convertir/jpg-a-webp/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pepewowpython.github.io/convertir/webp-a-jpg/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pepewowpython.github.io/convertir/webp-a-png/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pepewowpython.github.io/convertir/avif-a-jpg/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pepewowpython.github.io/convertir/svg-a-png/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pepewowpython.github.io/convertir/png-a-ico/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pepewowpython.github.io/convertir/jpg-a-pdf/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pepewowpython.github.io/convertir/png-a-pdf/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://pepewowpython.github.io/paginas/acerca.html</loc><priority>0.4</priority></url>
   <url><loc>https://pepewowpython.github.io/paginas/privacidad.html</loc><priority>0.2</priority></url>
   <url><loc>https://pepewowpython.github.io/paginas/terminos.html</loc><priority>0.2</priority></url>

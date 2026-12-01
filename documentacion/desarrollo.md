@@ -30,6 +30,16 @@ El estilo es el de una «mesa de luz» de preprensa: zona de carga con tablero d
 
 Tipografías: **Unbounded** para títulos y **Instrument Sans** para el texto (Google Fonts). Todo está en `assets/css/styles.css`, con las variables al inicio.
 
+## Páginas de conversión
+
+`convertir/<origen>-a-<destino>/index.html` son páginas para búsquedas concretas («convertir png a jpg»). Se generan con:
+
+```bash
+python3 scripts/generar-conversiones.py
+```
+
+El script toma `index.html` como plantilla, cambia título, descripción, textos y preguntas, fija el formato de salida con `<body data-target="...">` (que `app.js` lee al iniciar), y actualiza el bloque «Conversiones populares» de `index.html` y el `sitemap.xml`. Para añadir una conversión, agrega una entrada a `PAGINAS` en el script con textos propios (no copies los de otra página: Google penaliza el contenido duplicado) y vuelve a ejecutarlo. **Después de cambiar `index.html`, ejecuta el script de nuevo** para que las páginas de conversión hereden el cambio.
+
 ## Agregar un formato de salida
 
 1. Añade una entrada en el arreglo `FORMATS` de `assets/js/app.js` (`id`, `label`, `mime`, `ext`, `lossy`, `alpha`, `ink`) y su texto en `HINTS`.
