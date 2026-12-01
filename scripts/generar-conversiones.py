@@ -14,6 +14,8 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 BASE = "https://pepewowpython.github.io/"
+# Otras apps publicadas en el mismo dominio (cada una en su propio repo).
+OTRAS_APPS = ["qr/"]
 
 PAGINAS = [
     dict(slug="png-a-jpg", de="PNG", a="JPG", target="jpeg",
@@ -219,6 +221,7 @@ def main():
 
     urls = [f"  <url><loc>{BASE}</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>"]
     urls += [f"  <url><loc>{BASE}convertir/{p['slug']}/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>" for p in PAGINAS]
+    urls += [f"  <url><loc>{BASE}{app}</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>" for app in OTRAS_APPS]
     urls += [f"  <url><loc>{BASE}paginas/{n}.html</loc><priority>{pr}</priority></url>"
              for n, pr in [("acerca", "0.4"), ("privacidad", "0.2"), ("terminos", "0.2")]]
     (RAIZ / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
