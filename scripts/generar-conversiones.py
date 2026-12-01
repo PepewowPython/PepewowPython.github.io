@@ -15,7 +15,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 BASE = "https://pepewowpython.github.io/"
 # Otras apps publicadas en el mismo dominio (cada una en su propio repo).
-OTRAS_APPS = ["qr/"]
+OTRAS_APPS = ["qr/"] + [f"qr/{s}/" for s in ["whatsapp", "wifi", "menu-restaurante", "instagram", "ubicacion", "resenas-google"]]
 
 PAGINAS = [
     dict(slug="png-a-jpg", de="PNG", a="JPG", target="jpeg",
