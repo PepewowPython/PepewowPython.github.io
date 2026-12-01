@@ -25,6 +25,9 @@ Reemplaza `https://pepewowpython.github.io/` por tu dominio en:
 
 ## 3. Activar AdSense
 
+> Estado: cuenta creada (`ca-pub-4156180543748406`), sitio `pepewowpython.github.io` añadido, código de verificación en el `<head>` de todas las páginas y `ads.txt` completado. Faltan los bloques de anuncios (paso 2, segundo punto) cuando AdSense apruebe el sitio.
+
+
 1. Crea la cuenta en [adsense.google.com](https://adsense.google.com) y agrega tu dominio.
 2. En `index.html`:
    - Descomenta el `<script>` de AdSense del `<head>`.
